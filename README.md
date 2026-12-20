@@ -20,7 +20,7 @@ Deployed the Retail Store microservices on Amazon EKS with full Infrastructure-a
 | 7 | Canary deployment with weighted traffic + rollback | Done |
 | 8 | Prometheus + Grafana (port-forward only) | Done |
 | 10 | Load test | Done |
-| 11 | Cleanup | In progress |
+| 11 | Cleanup | Done |
 
 ### Architecture
 - **EKS** cluster with managed node group (t3.small)
